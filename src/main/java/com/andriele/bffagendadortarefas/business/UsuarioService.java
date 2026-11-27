@@ -1,6 +1,7 @@
 package com.andriele.bffagendadortarefas.business;
 
 import com.andriele.bffagendadortarefas.business.dto.in.EnderecoDTORequest;
+import com.andriele.bffagendadortarefas.business.dto.in.LoginRequestDTO;
 import com.andriele.bffagendadortarefas.business.dto.in.TelefoneDTORequest;
 import com.andriele.bffagendadortarefas.business.dto.in.UsuarioDTORequest;
 import com.andriele.bffagendadortarefas.business.dto.out.EnderecoDTOResponse;
@@ -23,7 +24,7 @@ public class UsuarioService {
         return client.salvaUsuario(usuarioDTO);
     }
 
-    public String loginUsuario(UsuarioDTORequest usuarioDTO){
+    public String loginUsuario(LoginRequestDTO usuarioDTO){
         return  client.login(usuarioDTO);
     }
 
